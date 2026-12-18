@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+anthropic
+openai
+python-dotenv
+psycopg[binary,pool]>=3.2
